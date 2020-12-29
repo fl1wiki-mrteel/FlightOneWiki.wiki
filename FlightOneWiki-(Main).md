@@ -1,6 +1,4 @@
 # Welcome to the FlightOneWiki wiki!
-
-# FlightOneWiki
 The inofficial Wiki, by the community</br>
 
 # Contribute
